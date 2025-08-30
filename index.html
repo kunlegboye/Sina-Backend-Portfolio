@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sina Ajagboye - Senior Backend Engineer</title>
+    <meta name="description" content="Senior Backend Engineer with 4+ years experience in Node.js, Express.js, and Nest.js">
+    
+    <!-- React and Babel -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <script type="text/babel">
+        const Portfolio = () => {
+          return (
+            <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100">
+              {/* Header */}
+              <header className="bg-white shadow-md">
+                <div className="max-w-6xl mx-auto px-4 py-4">
+                  <div className="flex justify-between items-center">
+                    <h1 className="text-2xl font-bold text-gray-800">Sina Ajagboye</h1>
+                    <nav className="hidden md:flex space-x-8">
+                      <a href="#about" className="text-gray-600 hover:text-indigo-600 transition-colors">About</a>
+                      <a href="#experience" className="text-gray-600 hover:text-indigo-600 transition-colors">Experience</a>
+                      <a href="#projects" className="text-gray-600 hover:text-indigo-600 transition-colors">Projects</a>
+                      <a href="#contact" className="text-gray-600 hover:text-indigo-600 transition-colors">Contact</a>
+                    </nav>
+                  </div>
+                </div>
+              </header>
+
+              {/* Hero Section */}
+              <section id="about" className="py-20 px-4">
+                <div className="max-w-4xl mx-auto text-center">
+                  <h2 className="text-5xl font-bold text-gray-800 mb-6">
+                    Senior Backend Engineer
+                  </h2>
+                  <p className="text-xl text-gray-600 mb-8">
+                    Node.js | Express.js | Nest.js | APIs | Microservices
+                  </p>
+                  <p className="text-lg text-gray-700 mb-12 max-w-3xl mx-auto">
+                    Accomplished Backend Engineer with 4+ years of experience architecting scalable APIs and 
+                    microservices. Proven track record building secure, high-performance systems for 10,000+ users.
+                  </p>
+                  
+                  {/* Contact Info */}
+                  <div className="flex flex-wrap justify-center gap-6 mb-12">
+                    <a href="mailto:kunlegboye001@gmail.com" className="flex items-center gap-2 text-indigo-600 hover:text-indigo-800 transition-colors">
+                      <span>📧</span> kunlegboye001@gmail.com
+                    </a>
+                    <a href="tel:+2348132245767" className="flex items-center gap-2 text-indigo-600 hover:text-indigo-800 transition-colors">
+                      <span>📱</span> +234 813 224 5767
+                    </a>
+                    <a href="https://github.com/kunlegboye" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-indigo-600 hover:text-indigo-800 transition-colors">
+                      <span>🔗</span> GitHub
+                    </a>
+                    <a href="https://www.linkedin.com/in/sina-ajagboye/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-indigo-600 hover:text-indigo-800 transition-colors">
+                      <span>💼</span> LinkedIn
+                    </a>
+                    <span className="flex items-center gap-2 text-gray-600">
+                      <span>📍</span> Lagos, Nigeria
+                    </span>
+                  </div>
+
+                  {/* Quick Stats */}
+                  <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div className="bg-white rounded-lg p-4 shadow-md">
+                      <div className="text-2xl font-bold text-indigo-600">10K+</div>
+                      <div className="text-sm text-gray-600">Users Served</div>
+                    </div>
+                    <div className="bg-white rounded-lg p-4 shadow-md">
+                      <div className="text-2xl font-bold text-indigo-600">30%</div>
+                      <div className="text-sm text-gray-600">Performance Boost</div>
+                    </div>
+                    <div className="bg-white rounded-lg p-4 shadow-md">
+                      <div className="text-2xl font-bold text-indigo-600">4+</div>
+                      <div className="text-sm text-gray-600">Years Experience</div>
+                    </div>
+                    <div className="bg-white rounded-lg p-4 shadow-md">
+                      <div className="text-2xl font-bold text-indigo-600">85%</div>
+                      <div className="text-sm text-gray-600">Test Coverage</div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              {/* Tech Stack */}
+              <section className="py-16 bg-white">
+                <div className="max-w-6xl mx-auto px-4">
+                  <h2 className="text-3xl font-bold text-center mb-12 text-gray-800">Technical Expertise</h2>
+                  <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div>
+                      <h3 className="text-lg font-semibold mb-4 text-indigo-600">Backend</h3>
+                      <div className="flex flex-wrap gap-2">
+                        {['Node.js', 'Nest.js', 'Express.js', 'TypeScript', 'GraphQL'].map(tech => (
+                          <span key={tech} className="bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full text-sm">
+                            {tech}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                    <div>
+                      <h3 className="text-lg font-semibold mb-4 text-indigo-600">Databases</h3>
+                      <div className="flex flex-wrap gap-2">
+                        {['PostgreSQL', 'MongoDB', 'Redis', 'TypeORM', 'Sequelize'].map(tech => (
+                          <span key={tech} className="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">
+                            {tech}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                    <div>
+                      <h3 className="text-lg font-semibold mb-4 text-indigo-600">Cloud & DevOps</h3>
+                      <div className="flex flex-wrap gap-2">
+                        {['AWS', 'Docker', 'Kubernetes', 'CI/CD', 'AWS CDK'].map(tech => (
+                          <span key={tech} className="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm">
+                            {tech}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                    <div>
+                      <h3 className="text-lg font-semibold mb-4 text-indigo-600">Testing & Security</h3>
+                      <div className="flex flex-wrap gap-2">
+                        {['Jest', 'TDD', 'JWT', 'RBAC', 'Socket.IO'].map(tech => (
+                          <span key={tech} className="bg-red-100 text-red-800 px-3 py-1 rounded-full text-sm">
+                            {tech}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              {/* Experience */}
+              <section id="experience" className="py-16 bg-gray-50">
+                <div className="max-w-6xl mx-auto px-4">
+                  <h2 className="text-3xl font-bold text-center mb-12 text-gray-800">Professional Experience</h2>
+                  
+                  <div className="space-y-8">
+                    {/* MaxNg */}
+                    <div className="bg-white rounded-lg p-6 shadow-md">
+                      <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
+                        <div>
+                          <h3 className="text-xl font-bold text-gray-800">Software Engineer (Backend)</h3>
+                          <p className="text-indigo-600 font-semibold">MaxNg</p>
+                        </div>
+                        <span className="text-gray-600">Nov 2021 - Present</span>
+                      </div>
+                      
+                      <p className="text-gray-700 mb-4">
+                        <strong>Technologies:</strong> Node.js, Nest.js, Express.js, PostgreSQL, TypeORM, AWS CDK, Docker, RBAC, Redis
+                      </p>
+                      
+                      <div className="grid md:grid-cols-2 gap-4">
+                        <div className="bg-blue-50 p-4 rounded-lg">
+                          <h4 className="font-semibold text-blue-800 mb-2">Backend Optimization</h4>
+                          <p className="text-sm text-gray-700">
+                            Optimized services for 10,000+ users, improving performance by 30% through PostgreSQL tuning and Redis caching.
+                          </p>
+                        </div>
+                        <div className="bg-green-50 p-4 rounded-lg">
+                          <h4 className="font-semibold text-green-800 mb-2">Team Leadership</h4>
+                          <p className="text-sm text-gray-700">
+                            Mentored 3 junior engineers and increased test coverage from 60% to 85% for critical services.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Decagon */}
+                    <div className="bg-white rounded-lg p-6 shadow-md">
+                      <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
+                        <div>
+                          <h3 className="text-xl font-bold text-gray-800">Software Engineer (Full Stack)</h3>
+                          <p className="text-indigo-600 font-semibold">Decagon</p>
+                        </div>
+                        <span className="text-gray-600">Jun 2021 - Nov 2021</span>
+                      </div>
+                      
+                      <p className="text-gray-700 mb-4">
+                        <strong>Technologies:</strong> Node.js, Express.js, PostgreSQL, TypeORM, MongoDB, Socket.IO, Redis, Docker, AWS
+                      </p>
+                      
+                      <div className="grid md:grid-cols-2 gap-4">
+                        <div className="bg-purple-50 p-4 rounded-lg">
+                          <h4 className="font-semibold text-purple-800 mb-2">API Development</h4>
+                          <p className="text-sm text-gray-700">
+                            Built scalable Node.js/Express.js APIs and real-time systems with Socket.IO for 500+ users.
+                          </p>
+                        </div>
+                        <div className="bg-yellow-50 p-4 rounded-lg">
+                          <h4 className="font-semibold text-yellow-800 mb-2">E-Commerce Solutions</h4>
+                          <p className="text-sm text-gray-700">
+                            Developed payment integrations, reducing checkout errors by 20% and improving transaction reliability.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              {/* Projects */}
+              <section id="projects" className="py-16 bg-white">
+                <div className="max-w-6xl mx-auto px-4">
+                  <h2 className="text-3xl font-bold text-center mb-12 text-gray-800">Featured Projects</h2>
+                  
+                  <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div className="bg-gradient-to-br from-blue-50 to-indigo-100 rounded-lg p-6 shadow-md hover:shadow-lg transition-shadow">
+                      <h3 className="text-xl font-bold mb-3 text-gray-800">MaxOneDoms</h3>
+                      <p className="text-gray-600 text-sm mb-3">Node.js, Express.js, PostgreSQL, React.js</p>
+                      <p className="text-gray-700 mb-4">
+                        Business welfare application serving 10,000+ users with RBAC, contract management, and scalable APIs.
+                      </p>
+                      <div className="flex flex-wrap gap-2">
+                        <span className="bg-blue-100 text-blue-800 px-2 py-1 rounded text-xs">RBAC</span>
+                        <span className="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">10K+ Users</span>
+                        <span className="bg-purple-100 text-purple-800 px-2 py-1 rounded text-xs">99.9% Uptime</span>
+                      </div>
+                    </div>
+
+                    <div className="bg-gradient-to-br from-green-50 to-emerald-100 rounded-lg p-6 shadow-md hover:shadow-lg transition-shadow">
+                      <h3 className="text-xl font-bold mb-3 text-gray-800">PAMs Web</h3>
+                      <p className="text-gray-600 text-sm mb-3">Nest.js, TypeORM, PostgreSQL</p>
+                      <p className="text-gray-700 mb-4">
+                        Role-based platform with real-time updates and optimized data handling for large-scale user bases.
+                      </p>
+                      <div className="flex flex-wrap gap-2">
+                        <span className="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">Real-time</span>
+                        <span className="bg-blue-100 text-blue-800 px-2 py-1 rounded text-xs">Nest.js</span>
+                        <span className="bg-purple-100 text-purple-800 px-2 py-1 rounded text-xs">Scalable</span>
+                      </div>
+                    </div>
+
+                    <div className="bg-gradient-to-br from-purple-50 to-pink-100 rounded-lg p-6 shadow-md hover:shadow-lg transition-shadow">
+                      <h3 className="text-xl font-bold mb-3 text-gray-800">Real-Time Chat</h3>
+                      <p className="text-gray-600 text-sm mb-3">Node.js, Socket.IO, PostgreSQL</p>
+                      <p className="text-gray-700 mb-4">
+                        Real-time chat system with secure authentication, message persistence, and user management.
+                      </p>
+                      <div className="flex flex-wrap gap-2">
+                        <span className="bg-purple-100 text-purple-800 px-2 py-1 rounded text-xs">Socket.IO</span>
+                        <span className="bg-red-100 text-red-800 px-2 py-1 rounded text-xs">Real-time</span>
+                        <span className="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">Secure</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              {/* Contact CTA */}
+              <section id="contact" className="py-20 bg-gradient-to-r from-indigo-600 to-purple-600">
+                <div className="max-w-4xl mx-auto text-center px-4">
+                  <h2 className="text-4xl font-bold text-white mb-6">
+                    Let's Build Something Amazing Together
+                  </h2>
+                  <p className="text-xl text-indigo-100 mb-8">
+                    Ready to tackle complex technical challenges and deliver exceptional results.
+                  </p>
+                  <div className="flex flex-wrap justify-center gap-4">
+                    <a 
+                      href="mailto:kunlegboye001@gmail.com" 
+                      className="bg-white text-indigo-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
+                    >
+                      📧 Get In Touch
+                    </a>
+                    <a 
+                      href="https://github.com/kunlegboye" 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      className="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-indigo-600 transition-colors"
+                    >
+                      🔗 View GitHub
+                    </a>
+                    <a 
+                      href="https://www.linkedin.com/in/sina-ajagboye/" 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      className="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-indigo-600 transition-colors"
+                    >
+                      💼 LinkedIn
+                    </a>
+                  </div>
+                </div>
+              </section>
+
+              {/* Footer */}
+              <footer className="bg-gray-800 text-white py-8">
+                <div className="max-w-6xl mx-auto px-4 text-center">
+                  <p>&copy; 2025 Sina Ajagboye. Committed to excellence in backend development.</p>
+                </div>
+              </footer>
+            </div>
+          );
+        };
+
+        // Render the component
+        ReactDOM.render(<Portfolio />, document.getElementById('root'));
+    </script>
+</body>
+</html>
